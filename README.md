@@ -29,3 +29,11 @@ Deberás instalarla manualmente en modo desarrollador:
 *   **Service Worker**: Una vez extraída la información, se envía a `background.js`, que gestiona la comunicación persistente y avisa al módulo de almacenamiento.
 *   **Almacenamiento Local (StorageService)**: Usa la API `chrome.storage.local` para guardar tus postulaciones directamente en tu navegador. Tus datos son privados y no se envían a servidores externos.
 *   **Popup / Dashboard**: Toda la interfaz final interactiva se controla en `popup.html`, su hoja de estilos `popup.css` y el script de la vista y exportación `popup.js`.
+
+## 🤝 Soporte y Contacto
+
+Si encuentras algún error (bug), oferta que no se guarda bien, o tienes alguna sugerencia de mejora, por favor, **abre una Issue** en este repositorio de GitHub o avísame directamente. ¡Toda ayuda para mejorar JobTracker es bienvenida!
+
+## 📄 Licencia
+
+Este proyecto está bajo la Licencia MIT - siéntete libre de usarlo, modificarlo y compartirlo, manteniendo siempre el crédito al autor original.
