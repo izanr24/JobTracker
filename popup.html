@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Lista Ofertas Dashboard </title>
+  <link rel="stylesheet" href="popup.css">
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <header class="header">
+
+      <div class="logo-area">
+
+        <h1> Lista Ofertas </h1>
+        <span class="badge" id="total-jobs"> 0 guardadas </span>
+
+      </div>
+
+      <button id="btn-export" class="btn btn-icon" title="Exportar a CSV"> Exportar ⬇️ </button>
+
+    </header>
+
+    <div class="filtro-bar">
+
+      <input type="text" id="search-input" placeholder="Buscar empresa o puesto..." class="search-input">
+
+      <div class="filtro-row">
+
+        <select id="status-filter" class="status-select">
+
+          <option value="all"> Estado: Todos </option>
+          <option value="inscrito"> Recién inscrito </option>
+          <option value="avanzando"> Avanzando </option>
+          <option value="entrevista"> Entrevista </option>
+          <option value="descartado"> Descartado </option>
+
+        </select>
+
+        <select id="filtro-plataforma" class="status-select">
+
+          <option value="all"> Plataforma: Todas </option>
+          <option value="linkedin"> LinkedIn </option>
+          <option value="infojobs"> InfoJobs </option>
+
+        </select>
+
+        <select id="filtro-fecha" class="status-select">
+
+          <option value="all"> Fecha: Todas </option>
+          <option value="today"> Hoy </option>
+          <option value="week"> Última semana </option>
+          <option value="month"> Último mes </option>
+
+        </select>
+
+      </div>
+
+    </div>
+
+    <div class="lista-trabajos" id="lista-trabajos">
+
+      <!-- Los items se generarán con JS -->
+
+      <div class="estado-vacio">
+
+        <p> No tienes ofertas guardadas aún. </p>
+        <span> Solicita ofertas en InfoJobs o LinkedIn para verlas aquí. </span>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="StorageService.js"></script>
+  <script src="popup.js"></script>
+
+</body>
+
+</html>

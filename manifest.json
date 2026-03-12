@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "Solicitudes de ofertas",
+  "version": "1.0.0",
+  "description": "Tu CRM personal para seguimiento automático de candidaturas en LinkedIn e InfoJobs.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "*://*.linkedin.com/*",
+    "*://*.infojobs.net/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Abrir Job Tracker"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.linkedin.com/*"
+      ],
+      "js": [
+        "content-linkedin.js"
+      ]
+    },
+    {
+      "matches": [
+        "*://*.infojobs.net/*"
+      ],
+      "js": [
+        "content-infojobs.js"
+      ]
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
